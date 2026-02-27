@@ -23,12 +23,12 @@ This system demonstrates **role-based access**, **medicine tracking**, **voice a
 ![Login Page](image-5.png)
 
 - **Elder Dashboard:**  
-![Elder Dashboard](image-6.png)
+![Elder Dashboard](image-1.png)
 
 - **Caregiver Dashboard:**  
-![Caregiver Dashboard](image-7.png)
+![Caregiver Dashboard](image-2.png)
 - **Alerts Page:**  
-![Alerts Page](image-8.png)
+![Alerts Page](image-3.png)
 
 ---
 
@@ -50,5 +50,6 @@ http://127.0.0.1:5000/
 
 
 4. Click Login as Elder → Elder dashboard → hear voice alerts and notifications with browser pop-ups
+
 
 5. Click Login as Caregiver → Caregiver dashboard

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elder Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Welcome, Elder</h1>
+
+    <div class="card">
+        <h2>Today's Medicines</h2>
+        <table>
+            <tr><th>Medicine</th><th>Time</th><th>Status</th></tr>
+            <tr><td>Paracetamol</td><td>8:00 AM</td><td>Not Taken</td></tr>
+            <tr><td>Vitamin D</td><td>10:00 AM</td><td>Taken</td></tr>
+        </table>
+    </div>
+
+    <a href="/alert"><button>View Alerts</button></a>
+    <footer>© 2026 Elder Care Prototype</footer>
+</body>
+<script>
+window.onload = function() {
+    alert("Reminder: Time to take your medicine!");
+}
+</script>
+</html>

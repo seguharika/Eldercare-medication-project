@@ -1,0 +1,91 @@
+/* ===== GENERAL STYLES ===== */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f8ff;  /* light blue */
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+
+h1, h2 {
+    color: #1e90ff;  /* bright blue */
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTON STYLES ===== */
+button {
+    background-color: #1e90ff;  /* blue button */
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #104e8b; /* dark blue on hover */
+    transform: scale(1.05);
+}
+
+/* ===== LINK STYLES ===== */
+a {
+    text-decoration: none; /* remove underline */
+}
+
+/* ===== CARD / BOX STYLES ===== */
+.card {
+    background-color: white;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== TABLE STYLES (for elder/caregiver lists) ===== */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #1e90ff;
+    color: white;
+}
+
+/* ===== ALERT MESSAGES ===== */
+.alert {
+    background-color: #ffcccb; /* light red */
+    color: #800000;
+    padding: 10px;
+    width: 60%;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* ===== FORM STYLES ===== */
+input[type=text], input[type=password] {
+    padding: 10px;
+    margin: 10px 0;
+    width: 80%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 30px;
+    color: #555;
+    font-size: 14px;
+}
